@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cat Gallery</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      background: linear-gradient(to right, #ff4d4d, #ff8c42);
+      font-family: Arial, sans-serif;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      width: min(100%, 960px);
+      justify-content: center;
+    }
+
+    .gallery-item {
+      flex: 0 0 calc(33.333% - 10px);
+      max-width: 280px;
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .gallery-item img {
+      display: block;
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .gallery-item p {
+      margin: 0;
+      padding: 10px;
+      text-align: center;
+      font-weight: bold;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <div class="gallery">
+    <div class="gallery-item"><img src="https://i.pinimg.com/webp/736x/80/53/8c/80538c8134887a6b2ec467f123f139d6.webp" alt="Cat 1" /><p>Cat 1</p></div>
+    <div class="gallery-item"><img src="https://i.pinimg.com/webp/736x/80/53/8c/80538c8134887a6b2ec467f123f139d6.webp" alt="Cat 2" /><p>Cat 2</p></div>
+    <div class="gallery-item"><img src="https://i.pinimg.com/webp/736x/80/53/8c/80538c8134887a6b2ec467f123f139d6.webp" alt="Cat 3" /><p>Cat 3</p></div>
+    <div class="gallery-item"><img src="https://i.pinimg.com/webp/736x/80/53/8c/80538c8134887a6b2ec467f123f139d6.webp" alt="Cat 4" /><p>Cat 4</p></div>
+    <div class="gallery-item"><img src="https://i.pinimg.com/webp/736x/80/53/8c/80538c8134887a6b2ec467f123f139d6.webp" alt="Cat 5" /><p>Cat 5</p></div>
+    <div class="gallery-item"><img src="https://i.pinimg.com/webp/736x/80/53/8c/80538c8134887a6b2ec467f123f139d6.webp" alt="Cat 6" /><p>Cat 6</p></div>
+    <div class="gallery-item"><img src="https://i.pinimg.com/webp/736x/80/53/8c/80538c8134887a6b2ec467f123f139d6.webp" alt="Cat 7" /><p>Cat 7</p></div>
+    <div class="gallery-item"><img src="https://i.pinimg.com/webp/736x/80/53/8c/80538c8134887a6b2ec467f123f139d6.webp" alt="Cat 8" /><p>Cat 8</p></div>
+    <div class="gallery-item"><img src="https://i.pinimg.com/webp/736x/80/53/8c/80538c8134887a6b2ec467f123f139d6.webp" alt="Cat 9" /><p>Cat 9</p></div>
+    <div class="gallery-item"><img src="https://i.pinimg.com/webp/736x/80/53/8c/80538c8134887a6b2ec467f123f139d6.webp" alt="Cat 10" /><p>Cat 10</p></div>
+    <div class="gallery-item"><img src="https://i.pinimg.com/webp/736x/80/53/8c/80538c8134887a6b2ec467f123f139d6.webp" alt="Cat 11" /><p>Cat 11</p></div>
+    <div class="gallery-item"><img src="https://i.pinimg.com/webp/736x/80/53/8c/80538c8134887a6b2ec467f123f139d6.webp" alt="Cat 12" /><p>Cat 12</p></div>
+    <div class="gallery-item"><img src="https://i.pinimg.com/webp/736x/80/53/8c/80538c8134887a6b2ec467f123f139d6.webp" alt="Cat 13" /><p>Cat 13</p></div>
+    <div class="gallery-item"><img src="https://i.pinimg.com/webp/736x/80/53/8c/80538c8134887a6b2ec467f123f139d6.webp" alt="Cat 14" /><p>Cat 14</p></div>
+    <div class="gallery-item"><img src="https://i.pinimg.com/webp/736x/80/53/8c/80538c8134887a6b2ec467f123f139d6.webp" alt="Cat 15" /><p>Cat 15</p></div>
+    <div class="gallery-item"><img src="https://i.pinimg.com/webp/736x/80/53/8c/80538c8134887a6b2ec467f123f139d6.webp" alt="Cat 16" /><p>Cat 16</p></div>
+    <div class="gallery-item"><img src="https://i.pinimg.com/webp/736x/80/53/8c/80538c8134887a6b2ec467f123f139d6.webp" alt="Cat 17" /><p>Cat 17</p></div>
+    <div class="gallery-item"><img src="https://i.pinimg.com/webp/736x/80/53/8c/80538c8134887a6b2ec467f123f139d6.webp" alt="Cat 18" /><p>Cat 18</p></div>
+    <div class="gallery-item"><img src="https://i.pinimg.com/webp/736x/80/53/8c/80538c8134887a6b2ec467f123f139d6.webp" alt="Cat 19" /><p>Cat 19</p></div>
+    <div class="gallery-item"><img src="https://i.pinimg.com/webp/736x/80/53/8c/80538c8134887a6b2ec467f123f139d6.webp" alt="Cat 20" /><p>Cat 20</p></div>
+    <div class="gallery-item"><img src="https://i.pinimg.com/webp/736x/80/53/8c/80538c8134887a6b2ec467f123f139d6.webp" alt="Cat 21" /><p>Cat 21</p></div>
+    <div class="gallery-item"><img src="https://i.pinimg.com/webp/736x/80/53/8c/80538c8134887a6b2ec467f123f139d6.webp" alt="Cat 22" /><p>Cat 22</p></div>
+    <div class="gallery-item"><img src="https://i.pinimg.com/webp/736x/80/53/8c/80538c8134887a6b2ec467f123f139d6.webp" alt="Cat 23" /><p>Cat 23</p></div>
+    <div class="gallery-item"><img src="https://i.pinimg.com/webp/736x/80/53/8c/80538c8134887a6b2ec467f123f139d6.webp" alt="Cat 24" /><p>Cat 24</p></div>
+  </div>
+</body>
+</html>
